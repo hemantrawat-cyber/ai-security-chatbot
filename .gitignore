@@ -1,0 +1,29 @@
+# Environment & Secrets
+.env
+*.env
+!.env.example
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Testing
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints/
+.pytest_cache/
+*.log
+
+# Generated Red Team Test Artifacts (keep latest baseline and templates)
+results/redteam_results_*.json
+results/redteam_report_*.md
+ai-security-pipeline/reports/*.xml
+ai-security-pipeline/reports/*.json
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
